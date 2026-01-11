@@ -1,0 +1,64 @@
+* {
+    margin: 0;
+    box-sizing: border-box; 
+}
+
+body {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    font-family: Arial, sans-serif;
+}
+
+button {
+    width: 300px;
+    height: 40px;
+    padding: 5px;
+    display: flex;
+    align-items: center;
+    border: none;
+    background-color:rgb(195, 242, 255);
+    position: relative;
+    color: rgb(0, 74, 95);
+    cursor: pointer;  
+}
+
+.setting {
+    margin-left: 5px;
+}
+
+.arrow {
+    position: absolute;
+    margin-left: 90%;
+  /* Default state (0 degrees rotation) */
+  transform: rotate(0deg);
+  /* Smooth transition effect over 0.3 seconds */
+  transition: transform 0.3s linear;
+}
+
+.rotate {
+  /* Rotated state (180 degrees) */
+  transform: rotate(180deg);
+}
+
+.subject {
+    margin-left: 15px;
+    font-size: 16px;
+    font-weight: bold;
+}
+
+.content {
+    position: absolute;
+    width: 300px;
+    background-color: rgb(195, 242, 255);
+    align-items: center;
+    color: rgb(0, 74, 95);  
+}
+
+.content-drop {
+    display: flex;
+    padding: 10px;
+    margin-left: 15px;
+}
